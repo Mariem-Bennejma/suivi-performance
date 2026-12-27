@@ -1,0 +1,52 @@
+﻿LIMEME HIBA (PERSONNE 1) – PARTIE 1 : DOMAINE DDD
+=====================================
+
+Votre partie : pom.xml, README.md, .gitignore et tout le dossier « domaine »
+(agrégats Seance, Athlete, Entraineur, Alerte ; value objects Mesure, Seuil,
+BilanDeSeance ; services du domaine ; événements ; tests du domaine).
+et le dossier de conception DDD (docs/conception : langage ubiquitaire,
+diagramme de cas d'utilisation, diagramme de classes). 43 fichiers.
+
+Vous passez EN PREMIER : vous créez le dépôt GitHub et vous invitez les deux autres.
+
+ÉTAPE 1 – Créer le dépôt
+  1. Allez sur https://github.com et connectez-vous.
+  2. En haut à droite : bouton « + » puis « New repository ».
+  3. Repository name : suivi-performance
+  4. Cochez « Public » (l'enseignante doit pouvoir ouvrir le lien).
+  5. NE cochez RIEN d'autre (pas de README, pas de .gitignore, pas de licence).
+  6. Cliquez sur « Create repository ».
+
+ÉTAPE 2 – Inviter les 2 autres personnes
+  1. Dans le dépôt : onglet « Settings » puis « Collaborators » (menu de gauche).
+  2. « Add people » : tapez le pseudo GitHub de Mariem (personne 2), puis « Add ».
+  3. Recommencez pour Balsem (personne 3).
+  4. Elles reçoivent une invitation par e-mail : elles doivent cliquer sur « Accept invitation ».
+
+ÉTAPE 3 – Envoyer votre partie
+  1. Revenez sur la page du dépôt (onglet « Code »).
+  2. Cliquez sur le lien « uploading an existing file ».
+  3. Ouvrez le dossier A-ENVOYER-SUR-GITHUB de ce zip (après l'avoir décompressé).
+  4. Sélectionnez TOUT ce qu'il contient (Ctrl + A) : .gitignore, docs, pom.xml, README.md, src.
+     ATTENTION : glissez le CONTENU, pas le dossier A-ENVOYER-SUR-GITHUB lui-même.
+  5. Glissez la sélection dans la page GitHub. Attendez que la liste des fichiers s'affiche.
+  6. En bas, dans « Commit changes », écrivez :
+        Partie 1 : domaine DDD (agrégats, value objects, services, événements) et tests
+  7. Cliquez sur « Commit changes ».
+
+ÉTAPE 4 – Prévenir les autres
+  Envoyez le lien du dépôt aux Mariem et Balsem :
+     https://github.com/VOTRE-PSEUDO/suivi-performance
+  La personne 2 peut alors envoyer sa partie.
+
+------------------------------------------------------------
+SI LE GLISSER-DÉPOSER NE MARCHE PAS (autre méthode, avec Git)
+------------------------------------------------------------
+Il faut Git installé (git-scm.com). Dans un terminal :
+    cd A-ENVOYER-SUR-GITHUB
+    git init
+    git add .
+    git commit -m "Partie 1 : domaine DDD (agrégats, value objects, services, événements) et tests"
+    git branch -M main
+    git remote add origin https://github.com/VOTRE-PSEUDO/suivi-performance.git
+    git push -u origin main
